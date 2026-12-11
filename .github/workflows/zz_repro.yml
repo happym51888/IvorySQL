@@ -3,6 +3,8 @@ name: zz_repro
 on:
   push:
     branches: [ ci/repro-3287 ]
+  pull_request:
+    branches: [ ci/repro-3287-base ]
   workflow_dispatch:
 
 permissions:
